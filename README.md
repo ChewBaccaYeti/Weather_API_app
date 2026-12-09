@@ -1,6 +1,6 @@
 Launch guide:
 
-![image](https://github.com/user-attachments/assets/Widget.png)
+![Weather app](assets/Widget.png)
 
 Run next command:
 
