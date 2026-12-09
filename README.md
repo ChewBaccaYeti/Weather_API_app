@@ -1,5 +1,7 @@
 Launch guide:
 
+![image](https://github.com/user-attachments/assets/Widget.png)
+
 Run next command:
 
 To set up virtual enviornment, run:
