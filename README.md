@@ -1,7 +1,5 @@
 Launch guide:
 
-![Weather app](assets/Widget.png)
-
 Run next command:
 
 To set up virtual enviornment, run:
@@ -25,3 +23,5 @@ To run application:
 ```-
 python main.py
 ```
+
+![Weather app](assets/Widget.png)
